@@ -1,0 +1,14 @@
+# Simulation output
+*.vcd
+*.vvp
+*.out
+*.fst
+a.out
+work/
+obj_dir/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
