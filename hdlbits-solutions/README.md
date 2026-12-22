@@ -20,14 +20,14 @@ Each solution file links back to the original problem.
 | ✅ | Combinational Logic: Multiplexers | [`03_circuits/01_combinational_logic/02_multiplexers/`](03_circuits/01_combinational_logic/02_multiplexers/) |
 | ✅ | Combinational Logic: Arithmetic Circuits | [`03_circuits/01_combinational_logic/03_arithmetic_circuits/`](03_circuits/01_combinational_logic/03_arithmetic_circuits/) |
 | ✅ | Combinational Logic: Karnaugh Map to Circuit | [`03_circuits/01_combinational_logic/04_karnaugh_map_to_circuit/`](03_circuits/01_combinational_logic/04_karnaugh_map_to_circuit/) |
-| ⬜ | Sequential Logic: Latches and Flip-Flops | [`03_circuits/02_sequential_logic/01_latches_and_flip_flops/`](03_circuits/02_sequential_logic/01_latches_and_flip_flops/) |
-| ⬜ | Sequential Logic: Counters | [`03_circuits/02_sequential_logic/02_counters/`](03_circuits/02_sequential_logic/02_counters/) |
+| ✅ | Sequential Logic: Latches and Flip-Flops | [`03_circuits/02_sequential_logic/01_latches_and_flip_flops/`](03_circuits/02_sequential_logic/01_latches_and_flip_flops/) |
+| ✅ | Sequential Logic: Counters | [`03_circuits/02_sequential_logic/02_counters/`](03_circuits/02_sequential_logic/02_counters/) |
 | ⬜ | Sequential Logic: Shift Registers | [`03_circuits/02_sequential_logic/03_shift_registers/`](03_circuits/02_sequential_logic/03_shift_registers/) |
 | ⬜ | Sequential Logic: More Circuits | [`03_circuits/02_sequential_logic/04_more_circuits/`](03_circuits/02_sequential_logic/04_more_circuits/) |
 | ⬜ | Sequential Logic: Finite State Machines | [`03_circuits/02_sequential_logic/05_finite_state_machines/`](03_circuits/02_sequential_logic/05_finite_state_machines/) |
 | ⬜ | Building Larger Circuits | [`03_circuits/03_building_larger_circuits/`](03_circuits/03_building_larger_circuits/) |
-| ⬜ | Verification: Reading Simulations | [`04_verification_reading_simulations/`](04_verification_reading_simulations/) |
-| ⬜ | Verification: Writing Testbenches | [`05_verification_writing_testbenches/`](05_verification_writing_testbenches/) |
+| ✅ | Verification: Reading Simulations | [`04_verification_reading_simulations/`](04_verification_reading_simulations/) |
+| ✅ | Verification: Writing Testbenches | [`05_verification_writing_testbenches/`](05_verification_writing_testbenches/) |
 
 **Completed:** Getting Started, Verilog Language, Combinational Logic
 **Next up:** Sequential Logic
